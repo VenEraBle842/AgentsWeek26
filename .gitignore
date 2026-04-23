@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Local data and script artifacts
+user_profile.json
+_demo_profile_*.json
+
+# IDE settings
+.idea/
+.vscode/
+
+# Jupyter Notebook checkpoints (optional, in case you run this via Jupiter)
+.ipynb_checkpoints/
